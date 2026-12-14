@@ -38,15 +38,13 @@
 | 6. Salaire des livreurs | / 7 |
 | 7. Application web (Flight MVC) | / 7 |
 | 8. Finalisation | / 5 |
-
----
-
+I
 ## 0. Préparation
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |4846 | À faire | On a besoin d'installer la composer|
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
